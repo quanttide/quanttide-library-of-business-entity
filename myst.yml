@@ -7,6 +7,5 @@ project:
     - file: docs/mitmproxy.md
     - file: docs/posthog.md
     - file: qtclass/business/paid.md
-    - file: qtclass/business/free.md
 site:
   template: book-theme
