@@ -9,4 +9,3 @@
   - gitlink_cleaner.py - GitLink 文档清洗器
 - [assets](./assets/) - 采集的文档资源
   - [gitlink](./assets/gitlink/) - 原始文档（含 Docusaurus frontmatter）
-  - [gitlink_cleaned](./assets/gitlink_cleaned/) - 清洗后的文档
